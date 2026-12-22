@@ -28,11 +28,11 @@
 - [Article](https://github.com/leosanqing/thoughtful-article) (记录下自己的想法)
 ### Recent Activities
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#4645](https://github.com/apache/flink-cdc/pull/4645) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
-2. 🗣 Commented on [#4645](https://github.com/apache/flink-cdc/pull/4645#issuecomment-7690905708) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
-3. 🗣 Commented on [#4645](https://github.com/apache/flink-cdc/pull/4645#issuecomment-7686842220) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
-4. 💪 Opened PR [#4645](https://github.com/apache/flink-cdc/pull/4645) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
-5. 🗣 Commented on [#3057](https://github.com/lbjlaq/Antigravity-Manager/issues/3057#issuecomment-7189072911) in [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)
+1. 🗣 Commented on [#4657](https://github.com/apache/flink-cdc/pull/4657#issuecomment-7942296938) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
+2. 💪 Opened PR [#4657](https://github.com/apache/flink-cdc/pull/4657) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
+3. 🎉 Merged PR [#4645](https://github.com/apache/flink-cdc/pull/4645) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
+4. 🗣 Commented on [#4645](https://github.com/apache/flink-cdc/pull/4645#issuecomment-7690905708) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
+5. 🗣 Commented on [#4645](https://github.com/apache/flink-cdc/pull/4645#issuecomment-7686842220) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
 <!--END_SECTION:activity-->
 
 ![github contribution grid snake animation](https://raw.githubusercontent.com/leosanqing/leosanqing/output/github-contribution-grid-snake.svg)
