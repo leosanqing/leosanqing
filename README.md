@@ -28,11 +28,11 @@
 - [Article](https://github.com/leosanqing/thoughtful-article) (记录下自己的想法)
 ### Recent Activities
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#8695](https://github.com/debezium/debezium/pull/8695) in [debezium/debezium](https://github.com/debezium/debezium)
-2. ℹ️ Labeled issue [#3375](https://github.com/debezium/dbz/issues/3375) in [debezium/dbz](https://github.com/debezium/dbz)
-3. ❗ Opened issue [#3375](https://github.com/debezium/dbz/issues/3375) in [debezium/dbz](https://github.com/debezium/dbz)
-4. 🎉 Merged PR [#4657](https://github.com/apache/flink-cdc/pull/4657) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
-5. 🗣 Commented on [#4657](https://github.com/apache/flink-cdc/pull/4657#issuecomment-7942296938) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
+1. 🗣 Commented on [#8695](https://github.com/debezium/debezium/pull/8695#issuecomment-8018378788) in [debezium/debezium](https://github.com/debezium/debezium)
+2. 💪 Opened PR [#8695](https://github.com/debezium/debezium/pull/8695) in [debezium/debezium](https://github.com/debezium/debezium)
+3. ℹ️ Labeled issue [#3375](https://github.com/debezium/dbz/issues/3375) in [debezium/dbz](https://github.com/debezium/dbz)
+4. ❗ Opened issue [#3375](https://github.com/debezium/dbz/issues/3375) in [debezium/dbz](https://github.com/debezium/dbz)
+5. 🎉 Merged PR [#4657](https://github.com/apache/flink-cdc/pull/4657) in [apache/flink-cdc](https://github.com/apache/flink-cdc)
 <!--END_SECTION:activity-->
 
 ![github contribution grid snake animation](https://raw.githubusercontent.com/leosanqing/leosanqing/output/github-contribution-grid-snake.svg)
